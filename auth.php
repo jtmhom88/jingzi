@@ -26,6 +26,7 @@ $path = '/root/documentRoot';
 set_include_path(get_include_path() . PATH_SEPARATOR . $path);
 
 $hostname =  $_SERVER['MYSQL_IP'];
+#print_r($_SERVER);
 
 $username = $_POST['Username1'];
 $password = $_POST['Password1'];

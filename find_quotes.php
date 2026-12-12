@@ -60,7 +60,7 @@ function quote_colorize($line,$nb) {
 	    		$fixed_line = '<font color="blue">' . $line . '</font>' ;
 		} 
 		if ($nb>0) {
-			$fixed_line = '<b><font color="#ff0000">' . $line . '</font></b>' ;
+			$fixed_line = '<b><font color="#7a1f5c">' . $line . '</font></b>' ;
 		}
 	}
 	// Return the colored line
